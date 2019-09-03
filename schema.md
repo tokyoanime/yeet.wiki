@@ -59,7 +59,7 @@
 | `cool`          | string    | not null, boolean, default => false |
 | `useful`        | string    | not null, boolean, default => false |
 | `review_id`     | integer   | not null, indexed, foreign key      |
-| `user_id`       | integer   | not null, indexed, foreign key      |
+| `user_id`       | integer   | indexed, foreign key                |
 | `created_at`    | datetime  | not null                            |
 | `updated_at`    | datetime  | not null                            |
 
