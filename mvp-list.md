@@ -1,6 +1,6 @@
 # MVP List
 
-Yeet, a Yelp clone, is a social media platform that allows users to share pictures and review of places they been to.
+Yeet, a Yelp clone, is a crowd-sourced local business review and social networking site.
 
 ### 1. Hosting on Heroku
 
