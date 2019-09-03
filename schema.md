@@ -40,6 +40,20 @@
 + index on `owner_id`
 + `owner_id` references users
 
+## `categories`
+| column name       | data type | details                         |
+|-------------------|-----------|---------------------------------|
+| `id`              | integer   | not null, primary key           |
+| `first_category`  | string    | not null, indexed               |
+| `second_category` | string    |                                 |
+| `third_category`  | string    |                                 |
+| `business_id`     | integer   | not null, indexed, foreign key  |
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
+
++ index on `business_id`
++ index on `first_category`
+
 ## `reviews`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
