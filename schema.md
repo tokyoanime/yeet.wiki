@@ -20,7 +20,6 @@
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
 | `business_name` | string    | not null, indexed     |
-| `categories`    | string    | not null, indexed     |
 | `address`       | string    | not null, indexed     |
 | `city`          | string    | not null, indexed     |
 | `state`         | string    | not null, indexed     |
@@ -32,7 +31,6 @@
 | `updated_at`    | datetime  | not null              |
 
 + index on `[business_name, address, zipcode], unique: true`
-+ index on `categories`
 + index on `address`
 + index on `city`
 + index on `state`
