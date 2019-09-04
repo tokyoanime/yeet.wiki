@@ -12,8 +12,8 @@ Yeet, a Yelp clone, is a crowd-sourced local business review and social networki
 ### 3. Business owners/customers can create a business page (3 day)
   + business page has standard useful information about business, such as, business name, address, type of business, business hours, phone #, and menu/services offered
   + anyone can share a business page via email/facebook/twitter
-  + logged in users can add pictures/review to a business page
-  + logged in users can save/favorite a business
+  + logged in users can add/remove pictures/review to a business page
+  + logged in users can save/favorite/unfavorite a business
 
 ### 4. Users can search/filters businesses by keyword & location (2 days)
   + User can search for any business with keyword near a location (ex: tacos near Fremont, CA)
