@@ -21,7 +21,7 @@
 |-----------------|-----------|-----------------------      |
 | `id`            | integer   | not null, primary key       |
 | `business_name` | string    | not null, indexed           |
-| `address`       | string    | not null, indexed           |
+| `address`       | string    | not null                    |
 | `city`          | string    | not null, indexed           |
 | `state`         | string    | not null, indexed           |
 | `zipcode`       | integer   | not null, indexed           |
@@ -128,9 +128,9 @@
 | column name     | data type | details                             |
 |-----------------|-----------|-------------------------------------|
 | `id`            | integer   | not null, primary key               |
-| `funny`         | string    | not null, boolean, default => false |
-| `cool`          | string    | not null, boolean, default => false |
-| `useful`        | string    | not null, boolean, default => false |
+| `funny`         | boolean   | not null, boolean, default => false |
+| `cool`          | boolean   | not null, boolean, default => false |
+| `useful`        | boolean   | not null, boolean, default => false |
 | `review_id`     | integer   | not null, indexed, foreign key      |
 | `user_id`       | integer   | indexed, foreign key                |
 | `created_at`    | datetime  | not null                            |
