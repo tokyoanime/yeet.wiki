@@ -34,8 +34,8 @@
 | `takeout`         | boolean   | indexed, default => false   |
 | `reservations`    | boolean   | indexed, default => false   |
 | `first_category`  | string    | not null, indexed           |
-| `second_category` | string    | default => null             |
-| `third_category`  | string    | default => null             |
+| `second_category` | string    |                             |
+| `third_category`  | string    |                             |
 | `mo_hrs`          | string    | default => null             |
 | `tu_hrs`          | string    | default => null             |
 | `we_hrs`          | string    | default => null             |
@@ -66,20 +66,6 @@
 
 + index on `user_id`
 + index on `business_id`
-
-## `pictures`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `pic_url`     | string    | not null                       |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `review_id`   | integer   | not null, indexed, foreign key |
-| `business_id` | integer   | not null, indexed, foreign key |
-| `comment`     | string    | default => null                |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-+ index on `user_id, review_id, business_id`
 
 ## `marks`
 | column name     | data type | details                             |
