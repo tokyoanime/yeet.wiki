@@ -7,8 +7,9 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user profile page
++ `GET /api/users/:id` - returns the user profile page
 + `POST /api/users` - sign up
++ `PATCH /api/users/:id` - edit user profile
 
 ### `session`
 + `POST /api/session` - log in
