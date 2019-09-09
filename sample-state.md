@@ -8,7 +8,7 @@
         email: myemail@aa.io,
       },
       2: {
-        id: 2,
+        id: 1,
         username: secondUser,
         email: otheremail@aa.io,
       }
@@ -25,25 +25,18 @@
         url: "https://www.mountainmikespizza.com/locations/fremont-washington/"
       }
     },
-    categories: {
-      1: {
-        id: 1,
-        first_category: "pizza",
-        second_category: "",
-        third_category: "",
-        business_id: 1
-      }
-    }
     reviews: {
       1: {
         id: 1,
         body: "great pizza",
+        rating: 4,
         user_id: 2,
         business_id: 1
       },
       2: {
         id: 2,
         body: "it was alright",
+        rating: 3,
         user_id: 1,
         business_id: 1
       }
