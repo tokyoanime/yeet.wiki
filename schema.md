@@ -14,8 +14,8 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ user has many reviews
-+ user has many businesses
++ `has_many` reviews
++ `has_many` businesses
 
 ## `businesses`
 | column name       | data type | details                     |
@@ -54,8 +54,8 @@
 + index on `price_range, parking, delivery, takeout, reservations`
 + index on `owner_id`
 + `owner_id` references users
-+ business belongs to user
-+ business has many reviews
++ `belongs_to` user
++ `has_many` reviews
 
 ## `reviews`
 | column name     | data type | details                        |
@@ -70,9 +70,9 @@
 
 + index on `user_id`
 + index on `business_id`
-+ review belongs to user
-+ review belongs to business
-+ review has one mark
++ `belongs_to` user
++ `belongs_to` business
++ `has_one` mark
 
 ## `marks`
 | column name     | data type | details                             |
@@ -91,5 +91,5 @@
 + index on `useful`
 + index on `review_id`
 + index on `[user_id, review_id], unique: true`
-+ marks belongs to user
-+ marks belongs to review
++ `belongs_to` user
++ `belongs_to` review
