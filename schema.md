@@ -38,13 +38,13 @@
 | `first_category`  | string    | not null, indexed           |
 | `second_category` | string    |                             |
 | `third_category`  | string    |                             |
-| `mo_hrs`          | string    | default => null             |
-| `tu_hrs`          | string    | default => null             |
-| `we_hrs`          | string    | default => null             |
-| `th_hrs`          | string    | default => null             |
-| `fr_hrs`          | string    | default => null             |
-| `sa_hrs`          | string    | default => null             |
-| `su_hrs`          | string    | default => null             |
+| `mo_hrs`          | string    |                             |
+| `tu_hrs`          | string    |                             |
+| `we_hrs`          | string    |                             |
+| `th_hrs`          | string    |                             |
+| `fr_hrs`          | string    |                             |
+| `sa_hrs`          | string    |                             |
+| `su_hrs`          | string    |                             |
 | `owner_id`        | integer   | indexed, foreign key        |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
