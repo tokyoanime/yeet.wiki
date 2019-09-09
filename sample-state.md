@@ -4,25 +4,44 @@
     users: {
       1: {
         id: 1,
-        username: myUserName,
+        userName: myUserName,
         email: myemail@aa.io,
       },
       2: {
         id: 1,
-        username: secondUser,
+        userName: secondUser,
         email: otheremail@aa.io,
       }
     },
     businesses: {
       1: {
         id: 1,
-        business_name: "Mountain Mike's Pizza",
-        street_address: "3952 Washington Blvd",
+        businessName: "Mountain Mike's Pizza",
+        streetAddress: "3952 Washington Blvd",
         city: "Fremont",
         state: "CA",
         zipcode: "94538",
+        latitude: 37.5319876,
+        longitude: -121.9603922,
         phone: 5104904007,
-        url: "https://www.mountainmikespizza.com/locations/fremont-washington/"
+        url: "https://www.mountainmikespizza.com/locations/fremont-washington/",
+        priceRange: "$$",
+        parking: true,
+        delivery: true,
+        takeout: true,
+        reservations: false,
+        first_category: "pizza",
+        second_category: "",
+        third_category: "",
+        moHrs: "11:00 am - 10:00 pm",
+        tuHrs: "11:00 am - 10:00 pm",
+        tuHrs: "11:00 am - 10:00 pm",
+        weHrs: "11:00 am - 10:00 pm",
+        thHrs: "11:00 am - 10:00 pm",
+        frHrs: "11:00 am - 10:00 pm",
+        saHrs: "11:00 am - 10:00 pm",
+        suHrs: "11:00 am - 10:00 pm",
+        ownerId: ,
       }
     },
     reviews: {
@@ -30,15 +49,15 @@
         id: 1,
         body: "great pizza",
         rating: 4,
-        user_id: 2,
-        business_id: 1
+        userId: 2,
+        businessId: 1
       },
       2: {
         id: 2,
         body: "it was alright",
         rating: 3,
-        user_id: 1,
-        business_id: 1
+        userId: 1,
+        businessId: 1
       }
     },
     marks: {
@@ -47,16 +66,16 @@
         funny: false,
         cool: false,
         useful: false,
-        review_id: 1,
-        user_id:
+        reviewId: 1,
+        userId:
       }
       2: {
         id: 2,
         funny: false,
         cool: true,
         useful: false,
-        review_id: 2,
-        user_id: 2
+        reviewId: 2,
+        userId: 2
       }
     }
   },
