@@ -22,4 +22,4 @@
 
 ### `review`
 + `POST /api/businesses/:business_id/review` - creates a new review
-+ `EDIT /api/businesses/:business_id/review` - edit/update a review
++ `PATCH /api/businesses/:business_id/review` - edit/update a review
