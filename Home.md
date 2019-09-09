@@ -9,3 +9,4 @@ Welcome to the Yeet wiki!
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
++ [Read Me](read-me)
