@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        userName: myUserName,
+        username: myUserName,
         email: myemail@aa.io,
       },
       2: {
@@ -20,7 +20,7 @@
         streetAddress: "3952 Washington Blvd",
         city: "Fremont",
         state: "CA",
-        zipcode: "94538",
+        zipcode: 94538,
         latitude: 37.5319876,
         longitude: -121.9603922,
         phone: 5104904007,
@@ -30,9 +30,9 @@
         delivery: true,
         takeout: true,
         reservations: false,
-        first_category: "pizza",
-        second_category: "",
-        third_category: "",
+        firstCategory: "pizza",
+        secondCategory: "",
+        thirdCategory: "",
         moHrs: "11:00 am - 10:00 pm",
         tuHrs: "11:00 am - 10:00 pm",
         tuHrs: "11:00 am - 10:00 pm",
