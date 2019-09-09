@@ -16,12 +16,10 @@
 
 + `/biz`
   + `SearchForm`
-+ `/biz/:bizName-:id`
++ `/biz/:id`
   + `BizShow`
-+ `/biz-pics/:bizName-:id`
++ `/biz-pics/:id`
   + `BizPicsIndex`
-+ `/biz-pics/:bizName-:id/:picId`
-  + `BizPicShow`
 
 ---
 
