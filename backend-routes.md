@@ -19,7 +19,8 @@
 + `POST /api/businesses` - creates a business page
 + `PATCH /api/businesses/:id` - edit a business page
 
-
 ### `review`
-+ `POST /api/businesses/:business_id/review` - creates a new review
-+ `PATCH /api/businesses/:business_id/review` - edit/update a review
++ `GET /api/reviews/:business_id` - get all reviews for a business
++ `POST /api/reviews/:business_id` - creates a new review
++ `EDIT /api/reviews/:business_id/edit` - edit/update a review
++ `DELETE /api/reviews/:review_id` - delete a review
