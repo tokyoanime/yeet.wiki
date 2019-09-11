@@ -2,7 +2,7 @@ Welcome to the Yeet wiki!
 
 # Yeet Design Documents
 
-[Yeet Live]()
+[Yeet Live](https://yeet-fullstack.herokuapp.com)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
