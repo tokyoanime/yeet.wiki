@@ -6,6 +6,8 @@
         id: 1,
         username: myUserName,
         email: myemail@aa.io,
+        fname: Lwin,
+        lname: Chin
       },
       2: {
         id: 1,
